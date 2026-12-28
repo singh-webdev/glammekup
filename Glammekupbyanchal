@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2b1721">
+  <meta name="description" content="Glam Makeover by Anchal Singh — bridal, engagement, party, cocktail and reception makeup in Sultanpur, Uttar Pradesh.">
+  <title>Glam Makeover by Anchal Singh | Sultanpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#2b1721;--wine:#6f304c;--rose:#c98291;--blush:#f8e9e9;--cream:#fffaf6;--gold:#c6a36a}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,91%);margin:auto}
+    .top{background:var(--ink);color:#fbeff0;padding:11px 0;font-size:13px;letter-spacing:.4px;text-align:center}
+    header{position:sticky;top:0;z-index:10;background:#fffaf6ee;backdrop-filter:blur(12px);border-bottom:1px solid #ead9d8}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:"Playfair Display",serif;font-size:23px;font-weight:700;line-height:1.05}.brand small{display:block;font:500 10px "DM Sans";letter-spacing:2.5px;color:var(--wine);margin-top:6px}
+    .links{display:flex;gap:27px;font-size:13px;font-weight:600}.links a:hover{color:var(--wine)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:3px;background:var(--wine);color:white;font-weight:700;font-size:13px;border:1px solid var(--wine);transition:.2s;cursor:pointer}
+    .btn:hover{background:var(--ink);border-color:var(--ink)}.btn.light{background:transparent;color:var(--wine)}.btn.light:hover{background:var(--wine);color:white}
+    .hero{background:linear-gradient(105deg,#2b1721f2 0%,#432334e8 48%,#43233470 100%),url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=2000&q=85') center/cover;min-height:620px;display:flex;align-items:center;color:white}
+    .hero-inner{max-width:650px;padding:90px 0}.eyebrow{color:#e7c9a0;letter-spacing:3px;text-transform:uppercase;font-size:11px;font-weight:700}
+    h1,h2,h3{font-family:"Playfair Display",serif}h1{font-size:clamp(42px,6vw,72px);line-height:1.06;margin:20px 0}.hero p{font-size:16px;line-height:1.8;color:#f3e7e8;max-width:540px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero .btn.light{border-color:#e7c9a0;color:white}.hero .btn.light:hover{background:#fff;color:var(--wine)}
+    section{padding:84px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 42px}.section-head .eyebrow{color:var(--wine)}h2{font-size:clamp(32px,4vw,46px);margin:12px 0 14px}.section-head p{color:#725f66;line-height:1.8;font-size:14px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about-photo{min-height:460px;background:linear-gradient(#6f304c22,#6f304c22),url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1100&q=85') center/cover;border-radius:3px;position:relative}
+    .photo-note{position:absolute;right:-18px;bottom:25px;background:white;padding:20px 24px;box-shadow:0 10px 35px #2b17211c;font-family:"Playfair Display";font-size:19px;color:var(--wine)}
+    .about-copy p{color:#725f66;line-height:1.9;font-size:15px}.signature{font-family:"Playfair Display";font-size:22px;color:var(--wine);margin-top:25px}
+    .services{background:var(--blush)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:#fffaf6;padding:30px 25px;min-height:220px;border:1px solid #eedcdd;transition:.2s}.service:hover{transform:translateY(-5px);box-shadow:0 15px 35px #4b253012}.number{color:var(--gold);font-size:12px;letter-spacing:2px}.service h3{font-size:24px;margin:18px 0 10px}.service p{color:#806c72;line-height:1.7;font-size:13px;margin:0}
+    .note{text-align:center;margin-top:26px;color:#755d66;font-size:13px}
+    .booking{background:var(--ink);color:white}.booking .section-head p{color:#e4cfd5}.booking .eyebrow{color:#e7c9a0}
+    form{max-width:760px;margin:auto;background:#fffaf6;color:var(--ink);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:17px}
+    label{display:block;font-size:12px;font-weight:700;margin-bottom:7px;color:#654b56}input,select,textarea{width:100%;padding:13px 12px;border:1px solid #e5d4d7;background:white;font:14px "DM Sans";border-radius:2px;color:var(--ink)}input:focus,select:focus,textarea:focus{outline:1px solid var(--rose);border-color:var(--rose)}.full{grid-column:1/-1}textarea{min-height:95px;resize:vertical}form .btn{width:100%;font-size:14px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-card{padding:30px;background:white;border:1px solid #eedcdd}.contact-card h3{font-size:24px;margin:0 0 12px}.contact-card p{color:#755f67;line-height:1.8;font-size:14px}.contact-card a.textlink{color:var(--wine);font-weight:700;text-decoration:underline}
+    footer{background:#1d1017;color:#e9dce0;padding:28px 0;text-align:center;font-size:12px;line-height:1.8}.foot-brand{font-family:"Playfair Display";font-size:20px;color:white}
+    .float{position:fixed;right:20px;bottom:20px;z-index:20;background:#168a55;color:white;padding:14px 18px;border-radius:40px;font-weight:700;font-size:13px;box-shadow:0 8px 24px #0003}
+    @media(max-width:760px){.links{display:none}.nav{height:68px}.hero{min-height:570px}.hero-inner{padding:75px 0}.about{grid-template-columns:1fr;gap:35px}.about-photo{min-height:350px;margin-right:12px}.cards{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}section{padding:65px 0}}
+    @media(max-width:520px){.cards{grid-template-columns:1fr}form{grid-template-columns:1fr;padding:22px}.full{grid-column:auto}.hero p{font-size:14px}.btn{padding:12px 16px}.float{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+  <div class="top">MAKEUP THAT FEELS LIKE YOU — ONLY MORE GLAMOROUS</div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#">Glam Makeover<small>BY ANCHAL SINGH</small></a>
+    <nav class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#booking">Enquiry</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#booking">BOOK AN APPOINTMENT</a>
+  </div></header>
+
+  <main>
+    <section class="hero"><div class="wrap"><div class="hero-inner">
+      <div class="eyebrow">Beauty • Elegance • Confidence</div>
+      <h1>Your Special Day.<br>Our Signature Glam.</h1>
+      <p>From bridal elegance to party-ready glam, enjoy a makeup look thoughtfully created for your occasion, outfit and personal style.</p>
+      <div class="hero-actions"><a class="btn" href="#booking">SEND AN ENQUIRY</a><a class="btn light" href="#services">EXPLORE SERVICES</a></div>
+    </div></div></section>
+
+    <section id="about"><div class="wrap about">
+      <div class="about-photo"><div class="photo-note">Beauty in every detail.</div></div>
+      <div class="about-copy"><div class="eyebrow">A little about us</div><h2>Meet Your Makeup Artist</h2>
+        <p>Welcome to <b>Glam Makeover by Anchal Singh</b>, your beauty destination in Sultanpur, Uttar Pradesh. Every look is planned with care, with attention to your features, outfit and the mood of your celebration.</p>
+        <p>Whether you want soft, graceful makeup or a glamorous statement look, the goal is to help you feel confident, comfortable and beautiful on your special occasion.</p>
+        <div class="signature">Thakur Anchal Singh</div><small>Owner & Makeup Artist</small>
+      </div>
+    </div></section>
+
+    <section class="services" id="services"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Our makeup services</div><h2>Find Your Perfect Look</h2><p>Makeup services for your celebrations, milestones and unforgettable moments.</p></div>
+      <div class="cards">
+        <article class="service"><div class="number">01 / BRIDAL</div><h3>Bridal Makeup</h3><p>Beautifully detailed bridal glam for your big day, designed around your style.</p></article>
+        <article class="service"><div class="number">02 / ENGAGEMENT</div><h3>Engagement Makeup</h3><p>Elegant, camera-ready makeup for your ring ceremony and engagement celebration.</p></article>
+        <article class="service"><div class="number">03 / PARTY</div><h3>Party Makeup</h3><p>A polished party look for birthdays, celebrations and special evenings.</p></article>
+        <article class="service"><div class="number">04 / GLAM</div><h3>Glam Party Makeup</h3><p>Statement glam with a refined finish when you want all eyes on you.</p></article>
+        <article class="service"><div class="number">05 / COCKTAIL</div><h3>Cocktail Party Makeup</h3><p>Modern, glamorous makeup to complement your cocktail-party outfit.</p></article>
+        <article class="service"><div class="number">06 / RECEPTION</div><h3>Reception Makeup</h3><p>Timeless, graceful reception makeup for a picture-perfect celebration.</p></article>
+      </div>
+      <div class="note">Pricing is shared personally by Anchal after discussing your service and requirements.</div>
+    </div></section>
+
+    <section class="booking" id="booking"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Let's plan your look</div><h2>Send Your Booking Enquiry</h2><p>Share your details below. Your enquiry will open directly in WhatsApp. Your contact number is kept off the public page.</p></div>
+      <form id="enquiryForm">
+        <div><label for="client">Your Name *</label><input id="client" required placeholder="Enter your name"></div>
+        <div><label for="service">Select Makeup Service *</label><select id="service" required><option value="">Choose a service</option><option>Bridal Makeup</option><option>Engagement Makeup</option><option>Party Makeup</option><option>Glam Party Makeup</option><option>Cocktail Party Makeup</option><option>Reception Makeup</option></select></div>
+        <div><label for="date">Event Date *</label><input id="date" type="date" required></div>
+        <div><label for="time">Preferred Time *</label><input id="time" type="time" required></div>
+        <div><label for="location">Your Event Location *</label><input id="location" required placeholder="Area / city / venue"></div>
+        <div><label for="guests">Any additional details</label><input id="guests" placeholder="Venue, getting-ready time, etc."></div>
+        <div class="full"><label for="message">Message (optional)</label><textarea id="message" placeholder="Tell us about your desired look or any special request..."></textarea></div>
+        <div class="full"><button class="btn" type="submit">SEND ENQUIRY ON WHATSAPP</button></div>
+      </form>
+    </div></section>
+
+    <section id="contact"><div class="wrap">
+      <div class="section-head"><div class="eyebrow">Visit / connect</div><h2>Let's Make You Glow</h2><p>For availability and personalised pricing, send an enquiry on WhatsApp.</p></div>
+      <div class="contact-grid">
+        <div class="contact-card"><h3>Glam Makeover by Anchal Singh</h3><p><b>Owner:</b> Thakur Anchal Singh<br><b>Location:</b> Vinoba Puri, Sultanpur, Uttar Pradesh, India</p><a class="textlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vinoba+Puri%2C+Sultanpur%2C+Uttar+Pradesh%2C+India">View location on Google Maps</a></div>
+        <div class="contact-card"><h3>Appointments & Pricing</h3><p>Share your event date, preferred time, makeup service and venue location. Anchal will personally confirm availability and pricing.</p><a class="btn" href="#booking">MAKE AN ENQUIRY</a></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="foot-brand">Glam Makeover by Anchal Singh</div>Vinoba Puri, Sultanpur, Uttar Pradesh<br>© <span id="year"></span> Glam Makeover. All rights reserved.</footer>
+  <a class="float" href="https://wa.me/917084545547?text=Hello%20Anchal%2C%20I%20would%20like%20to%20enquire%20about%20a%20makeup%20booking." target="_blank" rel="noopener">WhatsApp Enquiry</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const msg = `Hello Anchal ji, I would like to enquire about a makeup booking.%0A%0AName: ${encodeURIComponent(v('client'))}%0AService: ${encodeURIComponent(v('service'))}%0AEvent date: ${encodeURIComponent(v('date'))}%APreferred time: ${encodeURIComponent(v('time'))}%0AEvent location: ${encodeURIComponent(v('location'))}%0AAdditional details: ${encodeURIComponent(v('guests') || 'Not provided')}%0AMessage: ${encodeURIComponent(v('message') || 'None')}%0A%0APlease share availability and pricing.`;
+      window.open('https://wa.me/917084545547?text=' + msg, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
